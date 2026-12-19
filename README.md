@@ -29,6 +29,7 @@ This list might not be complete. In case I forgot something/somebody, please let
 
 ### Translations
 - Chinese: [dashinfantry](https://github.com/dashinfantry)
+- Czech: [MiPal666](https://github.com/MiPal666)
 - Finnish: [jorm1s](https://github.com/jorm1s)
 - French: [Patrick Hervieux](https://github.com/pherjung), [Nicolas Bourdais](https://github.com/nbourdais)
 - Hungarian: [edp17](https://github.com/edp17)
